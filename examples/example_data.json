@@ -1,0 +1,40 @@
+{
+  "portfolio_name": "Example portfolio",
+  "title": "Your year in the markets",
+  "date": "4 December 2026",
+  "currency": "€",
+  "total_value": 24850.0,
+  "invested_capital": 22000.0,
+  "cash": 650.0,
+  "price_gain": 1720.0,
+  "dividends": 410.0,
+  "realized_gain": 860.0,
+  "transaction_costs": 95.0,
+  "ongoing_costs": 28.0,
+  "total_return": 2895.0,
+  "irr": 11.4,
+  "twr": 13.2,
+  "holdings": [
+    {"name": "Vanguard FTSE All-World", "ticker": "VWCE", "value": 9800, "cost": 8900, "group": "World ETF"},
+    {"name": "Apple", "ticker": "AAPL", "value": 3100, "cost": 2600, "group": "Tech"},
+    {"name": "ASML", "ticker": "ASML", "value": 2400, "cost": 2550, "group": "Tech"},
+    {"name": "Enel", "ticker": "ENEL", "value": 2200, "cost": 1950, "group": "Utilities"},
+    {"name": "Allianz", "ticker": "ALV", "value": 2700, "cost": 2300, "group": "Financials"},
+    {"name": "Xtrackers EM", "ticker": "XMME", "value": 2000, "cost": 1880, "group": "EM ETF"},
+    {"name": "PayPal", "ticker": "PYPL", "value": 2000, "cost": 2100, "group": "Tech"}
+  ],
+  "sold": [
+    {"name": "Nike", "ticker": "NKE", "days": 140, "gain": -320, "gain_pct": -14.2},
+    {"name": "Nvidia", "ticker": "NVDA", "days": 60, "gain": 690, "gain_pct": 38.0},
+    {"name": "Intesa Sanpaolo", "ticker": "ISP", "days": 210, "gain": 310, "gain_pct": 16.5},
+    {"name": "Tesla", "ticker": "TSLA", "days": 12, "gain": 120, "gain_pct": 9.1},
+    {"name": "Bayer", "ticker": "BAYN", "days": 45, "gain": -95, "gain_pct": -6.3},
+    {"name": "iShares Gold", "ticker": "SGLN", "days": 95, "gain": 155, "gain_pct": 7.4}
+  ],
+  "dividend_payments": [
+    {"name": "Enel", "amount": 120, "month": "2026-07"},
+    {"name": "Allianz", "amount": 150, "month": "2026-05"},
+    {"name": "Apple", "amount": 40, "month": "2026-05"},
+    {"name": "Enel", "amount": 100, "month": "2026-01"}
+  ]
+}
